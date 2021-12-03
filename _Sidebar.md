@@ -1,0 +1,1 @@
+[![Language grade: Python](https://img.shields.io/lgtm/grade/python/g/RUB-Bioinf/omnisphero-cnn.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/RUB-Bioinf/omnisphero-cnn/context:python)
