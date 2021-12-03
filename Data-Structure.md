@@ -27,6 +27,7 @@ ESM9_D2_5:
    [r, g, b]
 ESM9_D2_6:
    [r, g, b]
+
 ...
 ```
 
@@ -58,6 +59,7 @@ ESM9_D2_3: 0
 ESM9_D2_4: 0
 ESM9_D2_5: 0
 ESM9_D2_6: 1
+
 ...
 ```
 
@@ -83,6 +85,7 @@ Table notation:
 | ESM9_D02_4 | 1561 | 2837 | 0 | ? |
 | ESM9_D02_5 | 1913 | 2842 | 0 | ? |
 | ESM9_D02_6 | 1806 | 2853 | 1 | ? |
+| ... | ... | ... | ... | 
 
 Raw notation (prediction version):
 ```
@@ -94,6 +97,8 @@ ESM9_D02_3;1628;2832;0
 ESM9_D02_4;1561;2837;0
 ESM9_D02_5;1913;2842;0
 ESM9_D02_6;1806;2853;1
+
+...
 ```
 
 This file matches the image IDs with the *x* and *y* coordinates for every nucleus in the ROI.
